@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Настройки — FreelanceHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <aside class="fixed inset-y-0 left-0 w-64 bg-gray-900 text-gray-200 flex flex-col p-6 z-40">
+    <h2 class="text-2xl font-bold mb-8">FreelanceHub</h2>
+    <nav class="flex flex-col gap-4">
+      <a href="dddru.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>📊</span> Приборная панель
+      </a>
+      <a href="indexakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💼</span> Биржа заказов
+      </a>
+      <a href="teamakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>👥</span> Моя команда
+      </a>
+      <a href="taxakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>📑</span> Налоговый отчет
+      </a>
+      <a href="billingakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💳</span> Выставление счетов
+      </a>
+      <a href="servicesakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>🔗</span> Подключенные сервисы
+      </a>
+    </nav>
+    <div class="mt-auto">
+      <h3 class="text-gray-400 text-sm mt-6 mb-2">Предпочтение</h3>
+      <a href="settingsakesha.html" class="flex items-center gap-3 p-2 rounded bg-gray-800 font-semibold">
+        <span>⚙️</span> Настройки
+      </a>
+      <a href="profileakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>🙍</span> Профиль
+      </a>
+    </div>
+  </aside>
+
+  <main class="ml-64 min-h-screen p-8">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <h1 class="text-2xl font-bold"> Настройки</h1>
+      <div class="flex gap-3">
+        <button id="resetAll" class="px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300">
+          Сбросить
+        </button>
+        <button id="saveAll" class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-500">
+           Сохранить все
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mt-6">
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Тема</h2>
+        <div class="flex items-center gap-3">
+          <button id="lightMode" class="px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300">☀️ Светлая</button>
+          <button id="darkMode" class="px-4 py-2 bg-gray-800 text-white rounded-lg hover:bg-gray-700">🌙 Тёмная</button>
+          <span id="themeBadge" class="ml-auto text-sm px-2 py-1 rounded bg-gray-100 text-gray-600">Текущая: Светлая</span>
+        </div>
+      </section>
+
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Язык интерфейса</h2>
+        <div class="flex items-center gap-4">
+          <select id="languageSelect" class="px-4 py-2 border rounded-lg">
+            <option value="ru">Русский</option>
+            <option value="en">English</option>
+            <option value="kz">Қазақша</option>
+          </select>
+          <span class="text-sm text-gray-500">Применяется ко всем страницам</span>
+        </div>
+      </section>
+
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Уведомления</h2>
+        <div class="space-y-3">
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <div>
+              <div class="font-medium">Email уведомления</div>
+              <div class="text-sm text-gray-500">Счета, платежи, важные события</div>
+            </div>
+            <input type="checkbox" id="emailNotif" class="w-5 h-5">
+          </label>
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <div>
+              <div class="font-medium">SMS уведомления</div>
+              <div class="text-sm text-gray-500">СМС о транзакциях</div>
+            </div>
+            <input type="checkbox" id="smsNotif" class="w-5 h-5">
+          </label>
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <div>
+              <div class="font-medium">Push-уведомления</div>
+              <div class="text-sm text-gray-500">Мгновенные оповещения в браузере</div>
+            </div>
+            <input type="checkbox" id="pushNotif" class="w-5 h-5">
+          </label>
+        </div>
+      </section>
+
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Безопасность</h2>
+        <div class="space-y-4">
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <div>
+              <div class="font-medium">Двухфакторная аутентификация (2FA)</div>
+              <div class="text-sm text-gray-500">Рекомендуется включить для аккаунта</div>
+            </div>
+            <input type="checkbox" id="twoFA" class="w-5 h-5">
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="newPass" type="password" placeholder="Новый пароль" class="px-4 py-2 border rounded-lg">
+            <input id="newPass2" type="password" placeholder="Повторите пароль" class="px-4 py-2 border rounded-lg">
+          </div>
+          <button id="changePass" class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800">
+            Обновить пароль
+          </button>
+          <p id="passNote" class="text-sm text-gray-500"></p>
+        </div>
+      </section>
+
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Персональные данные</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input id="userName" type="text" placeholder="Имя" class="px-4 py-2 border rounded-lg">
+          <input id="userCity" type="text" placeholder="Город" class="px-4 py-2 border rounded-lg">
+          <input id="userEmail" type="email" placeholder="Email" class="px-4 py-2 border rounded-lg sm:col-span-2">
+        </div>
+        <button id="saveProfile" class="mt-4 px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-500">
+          Сохранить профиль
+        </button>
+      </section>
+
+      <section class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold text-lg mb-4">Отображение интерфейса</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <span>Компактные таблицы</span>
+            <input type="checkbox" id="compactTables" class="w-5 h-5">
+          </label>
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <span>Анимации включены</span>
+            <input type="checkbox" id="enableAnimations" class="w-5 h-5">
+          </label>
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <span>Размер шрифта</span>
+            <select id="fontSize" class="px-3 py-2 border rounded-lg">
+              <option value="base">Обычный</option>
+              <option value="lg">Крупный</option>
+              <option value="xl">Очень крупный</option>
+            </select>
+          </label>
+          <label class="flex items-center justify-between p-3 border rounded-lg">
+            <span>Стиль графиков</span>
+            <select id="chartStyle" class="px-3 py-2 border rounded-lg">
+              <option value="line">Линейный</option>
+              <option value="bar">Столбчатый</option>
+              <option value="doughnut">Круговой</option>
+            </select>
+          </label>
+        </div>
+      </section>
+    </div>
+
+    <footer class="py-10 text-center text-sm text-purple-600">
+      © 2025 FreelanceHub.
+    </footer>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 right-6 hidden px-4 py-3 rounded-lg shadow bg-green-600 text-white">
+    Сохранено ✅
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const showToast = (text = "Сохранено ✅") => {
+      const t = $("toast");
+      t.textContent = text;
+      t.classList.remove("hidden");
+      setTimeout(() => t.classList.add("hidden"), 1800);
+    };
+
+    const applyTheme = (mode) => {
+      const root = document.documentElement;
+      const body = document.body;
+      if (mode === "dark") {
+        body.classList.add("bg-gray-950","text-white");
+        $("themeBadge").textContent = "Текущая: Тёмная";
+      } else {
+        body.classList.remove("bg-gray-950","text-white");
+        body.classList.add("bg-gray-100");
+        $("themeBadge").textContent = "Текущая: Светлая";
+      }
+    };
+
+    const load = (key, def) => JSON.parse(localStorage.getItem(key) ?? JSON.stringify(def));
+    const save = (key, val) => localStorage.setItem(key, JSON.stringify(val));
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const theme = load("fh_theme", "light");
+      applyTheme(theme);
+
+      $("languageSelect").value = load("fh_lang", "ru");
+
+      $("emailNotif").checked = load("fh_email", true);
+      $("smsNotif").checked = load("fh_sms", false);
+      $("pushNotif").checked = load("fh_push", true);
+
+      $("twoFA").checked = load("fh_2fa", false);
+
+      $("userName").value = load("fh_name", "Акеша");
+      $("userCity").value = load("fh_city", "Астана");
+      $("userEmail").value = load("fh_email_addr", "akesha@gmail.com");
+
+      $("compactTables").checked = load("fh_compact", false);
+      $("enableAnimations").checked = load("fh_anim", true);
+      $("fontSize").value = load("fh_font", "base");
+      $("chartStyle").value = load("fh_chart", "line");
+
+      $("lightMode").addEventListener("click", () => { save("fh_theme","light"); applyTheme("light"); });
+      $("darkMode").addEventListener("click", () => { save("fh_theme","dark"); applyTheme("dark"); });
+
+      $("languageSelect").addEventListener("change", e => save("fh_lang", e.target.value));
+      $("emailNotif").addEventListener("change", e => save("fh_email", e.target.checked));
+      $("smsNotif").addEventListener("change", e => save("fh_sms", e.target.checked));
+      $("pushNotif").addEventListener("change", e => save("fh_push", e.target.checked));
+      $("twoFA").addEventListener("change", e => save("fh_2fa", e.target.checked));
+
+      $("compactTables").addEventListener("change", e => save("fh_compact", e.target.checked));
+      $("enableAnimations").addEventListener("change", e => save("fh_anim", e.target.checked));
+      $("fontSize").addEventListener("change", e => save("fh_font", e.target.value));
+      $("chartStyle").addEventListener("change", e => save("fh_chart", e.target.value));
+
+      $("saveProfile").addEventListener("click", () => {
+        save("fh_name", $("userName").value.trim());
+        save("fh_city", $("userCity").value.trim());
+        save("fh_email_addr", $("userEmail").value.trim());
+        showToast("Профиль сохранён ✅");
+      });
+
+      $("changePass").addEventListener("click", () => {
+        const a = $("newPass").value;
+        const b = $("newPass2").value;
+        const note = $("passNote");
+        if (!a || a.length < 6) { note.textContent = "Пароль должен быть минимум 6 символов."; note.classList.replace("text-gray-500","text-red-600"); return; }
+        if (a !== b) { note.textContent = "Пароли не совпадают."; note.classList.replace("text-gray-500","text-red-600"); return; }
+        $("newPass").value = ""; $("newPass2").value = "";
+        note.textContent = "Пароль обновлён.";
+        note.classList.remove("text-red-600"); note.classList.add("text-green-600");
+        showToast("Пароль обновлён 🔒");
+      });
+
+      $("saveAll").addEventListener("click", () => {
+        showToast();
+      });
+
+      $("resetAll").addEventListener("click", () => {
+        const keys = ["fh_theme","fh_lang","fh_email","fh_sms","fh_push","fh_2fa","fh_name","fh_city","fh_email_addr","fh_compact","fh_anim","fh_font","fh_chart"];
+        keys.forEach(k => localStorage.removeItem(k));
+        location.reload();
+      });
+    });
+  </script>
+</body>
+</html>

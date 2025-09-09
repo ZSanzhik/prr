@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Заказ — Веб-разработка (гость)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+  <!-- Шапка -->
+  <header class="bg-purple-800 text-white p-6 flex justify-between items-center">
+    <h1 class="text-xl font-bold">FreelanceHub</h1>
+    <a href="index.html" class="hover:underline">Назад</a>
+  </header>
+
+  <!-- Контент -->
+  <main class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-10 mt-10">
+    <!-- Заголовок заказа -->
+    <h2 class="text-2xl font-bold text-gray-900">Веб-разработка</h2>
+    <p class="text-green-700 font-bold text-xl mt-2">500$</p>
+    <p class="text-gray-500 text-sm mt-1">🇺🇸 США</p>
+
+    <!-- Описание -->
+    <p class="text-gray-700 mt-6">
+      Нужно сверстать сайт компании (лендинг + адаптив + форма обратной связи).
+      Сроки — 2 недели. Требуется опыт с TailwindCSS.
+    </p>
+
+    <hr class="my-6">
+
+    <!-- Уведомление для гостя -->
+    <div class="bg-gray-50 p-6 rounded-xl text-center">
+      <p class="text-gray-600 mb-4">
+        🚫 Доступ к профилю заказчика доступен только зарегистрированным пользователям.
+      </p>
+
+      <div class="flex justify-center space-x-4">
+        <a href="register.html" 
+           class="bg-purple-700 text-white px-6 py-3 rounded-lg hover:bg-purple-800">
+          Зарегистрироваться
+        </a>
+        <a href="welcome.html" 
+           class="bg-gray-700 text-white px-6 py-3 rounded-lg hover:bg-gray-800">
+          Войти
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

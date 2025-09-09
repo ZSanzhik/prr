@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Подключенные сервисы — FreelanceHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex">
+
+  <!-- сайдбар -->
+  <aside class="w-64 bg-gray-900 text-gray-200 flex flex-col p-6">
+    <h2 class="text-2xl font-bold mb-8">FreelanceHub</h2>
+    <nav class="flex flex-col gap-4">
+      <a href="dashboard-ru.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>📊</span> Приборная панель
+      </a>
+      <a href="index.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💼</span> Биржа заказов
+      </a>
+      <a href="team.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>👥</span> Моя команда
+      </a>
+      <a href="tax.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>📑</span> Налоговый отчет
+      </a>
+      <a href="billing.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💳</span> Выставление счетов
+      </a>
+      <a href="services.html" class="flex items-center gap-3 p-2 rounded bg-gray-800 font-semibold">
+        <span>🔗</span> Подключенные сервисы
+      </a>
+    </nav>
+    <div class="mt-auto">
+      <h3 class="text-gray-400 text-sm mt-6 mb-2">Предпочтение</h3>
+      <a href="settings.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>⚙️</span> Настройки
+      </a>
+      <a href="profilesanzhik.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>🙍</span> Профиль
+      </a>
+    </div>
+  </aside>
+
+  <!-- мейн -->
+  <main class="flex-1 p-8">
+    <!-- хед -->
+    <div class="flex justify-between items-center mb-8">
+      <h1 class="text-2xl font-bold">Подключенные сервисы </h1>
+      <div class="flex items-center gap-4">
+        <!-- ызк -->
+        <div class="relative">
+          <details class="cursor-pointer">
+            <summary class="list-none px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 cursor-pointer">
+              🌐RU ▾
+            </summary>
+            <div class="absolute mt-2 bg-white border rounded-lg shadow-lg w-24">
+              <a href="services-en.html" class="block px-4 py-2 hover:bg-gray-100">🌐EN</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <!-- сервис -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- каспи -->
+      <div class="bg-white p-6 rounded-2xl shadow flex flex-col items-center text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/a/aa/Logo_of_Kaspi_bank.png/1024px-Logo_of_Kaspi_bank.png" 
+             alt="Kaspi" class="w-16 h-16 mb-4">
+        <h3 class="font-semibold text-lg">Kaspi.kz</h3>
+        <p class="text-sm text-gray-500 mb-4">Подключено для быстрых платежей</p>
+        <button class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-400">Отключить</button>
+      </div>
+
+      <!-- пайпал -->
+      <div class="bg-white p-6 rounded-2xl shadow flex flex-col items-center text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/512px-PayPal.svg.png" 
+             alt="PayPal" class="w-26 h-14 mb-4">
+        <h3 class="font-semibold text-lg">PayPal</h3>
+        <p class="text-sm text-gray-500 mb-4">Не подключено</p>
+        <button class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-500">Подключить</button>
+      </div>
+
+      <!-- гкгл -->
+      <div class="bg-white p-6 rounded-2xl shadow flex flex-col items-center text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Google_Drive_logo.png/512px-Google_Drive_logo.png" 
+             alt="Google Drive" class="w-16 h-16 mb-4">
+        <h3 class="font-semibold text-lg">Google Drive</h3>
+        <p class="text-sm text-gray-500 mb-4">Подключено для хранения файлов</p>
+        <button class="px-4 py-2 bg-red-500 text-white rounded-lg hover:bg-red-400">Отключить</button>
+      </div>
+
+      <!-- Telegram -->
+      <div class="bg-white p-6 rounded-2xl shadow flex flex-col items-center text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" 
+             alt="Telegram Bot" class="w-16 h-16 mb-4">
+        <h3 class="font-semibold text-lg">Telegram Bot</h3>
+        <p class="text-sm text-gray-500 mb-4">Не подключено</p>
+        <button class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-500">Подключить</button>
+      </div>
+
+      <!-- слак -->
+      <div class="bg-white p-6 rounded-2xl shadow flex flex-col items-center text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" 
+             alt="Slack" class="w-16 h-16 mb-4">
+        <h3 class="font-semibold text-lg">Slack</h3>
+        <p class="text-sm text-gray-500 mb-4">Для командных проектов</p>
+        <button class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-500">Подключить</button>
+      </div>
+
+      <!-- добавь -->
+      <div class="bg-gray-50 border-2 border-dashed border-gray-300 p-6 rounded-2xl flex flex-col justify-center items-center text-gray-500 hover:border-purple-500 hover:text-purple-600 cursor-pointer">
+        <span class="text-4xl mb-2">➕</span>
+        <p class="font-medium">Добавить новый сервис</p>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>

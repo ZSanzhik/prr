@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freelancer Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex">
+
+  <!-- сайдбар -->
+  <aside class="w-64 bg-gray-900 text-gray-200 flex flex-col p-6">
+    <h2 class="text-2xl font-bold mb-8">FreelanceHub</h2>
+    <nav class="flex flex-col gap-4">
+      <a href="ddd.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800 bg-gray-800 font-semibold">
+        <span>📊</span> Dashboard
+      </a>
+      <a href="indexakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💼</span> Job Board
+      </a>
+      <a href="teamakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>👥</span> My Team
+      </a>
+      <a href="taxakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>📑</span> Tax Report
+      </a>
+      <a href="billingakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>💳</span> Billing
+      </a>
+      <a href="servicesakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>🔗</span> Connected Services
+      </a>
+    </nav>
+    <div class="mt-auto">
+      <h3 class="text-gray-400 text-sm mt-6 mb-2">Preference</h3>
+      <a href="settingsakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>⚙️</span> Settings
+      </a>
+      <a href="profileakesha.html" class="flex items-center gap-3 p-2 rounded hover:bg-gray-800">
+        <span>🙍</span> Profile
+      </a>
+    </div>
+  </aside>
+
+  <!-- мейн -->
+  <main class="flex-1 p-8">
+    <!-- Header -->
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Hi, Akesha! 👋</h1>
+      <div class="flex items-center gap-4">
+        <!-- язык -->
+<div class="relative">
+  <details class="cursor-pointer">
+    <summary class="list-none px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 cursor-pointer">
+      🌐EN ▾
+    </summary>
+    <div class="absolute mt-2 bg-white border rounded-lg shadow-lg w-24">
+      <a href="dddru.html" class="block px-4 py-2 hover:bg-gray-100">🌐RU</a>
+    </div>
+  </details>
+</div>
+
+        </div>
+        <button class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-500">Download report</button>
+      </div>
+    </div>
+
+    <!-- аналитик -->
+    <div class="grid grid-cols-3 gap-6 mt-6">
+      <!-- круг -->
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h2 class="font-semibold mb-3">Analytics</h2>
+        <canvas id="doughnutChart" class="max-h-48"></canvas>
+        <div class="flex justify-between text-sm mt-4 text-gray-600">
+          <span>Respond rate: <b>0%</b></span>
+          <span>Order completion: <b>0</b></span>
+        </div>
+      </div>
+
+      <!-- зароботок-->
+      <div class="bg-white p-6 rounded-2xl shadow col-span-2">
+        <div class="flex justify-between items-center">
+          <h2 class="font-semibold">Earning reports</h2>
+          <span class="text-gray-500">Yearly</span>
+        </div>
+        <h3 class="text-2xl font-bold mt-2">$0 <span class="text-sm text-red-500">▼ 0%</span></h3>
+        <canvas id="lineChart" class="mt-4 h-40"></canvas>
+      </div>
+    </div>
+
+    <!-- проекты -->
+    <div class="bg-white mt-6 p-6 rounded-2xl shadow">
+      <div class="flex justify-between items-center">
+        <h2 class="font-semibold">Active projects (0)</h2>
+        <a href="indexakesha.html" button class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-500">Add new project</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- сайдбар-->
+  <aside class="w-80 bg-white p-6 shadow-lg">
+    <div class="bg-purple-500 text-white rounded-2xl p-6 text-center">
+      <img src="https://sun9-21.userapi.com/s/v1/ig2/_cOIGzmf5mWDZVqfoiCHV4wBRADNDUx-qiCqfPxRig4tIlKUYiB7SBniVyJ956TdGOYlxRnpGuwFEEcIr8QruBbY.jpg?quality=95&as=32x56,48x84,72x126,108x189,160x279,240x419,360x629,480x838,540x943,640x1118,720x1257,1080x1886,1179x2059&from=bu&cs=1179x0" class="w-20 h-20 mx-auto rounded-full border-4 border-white mb-3">
+      <h3 class="text-lg font-semibold">Akesha</h3>
+      <p class="text-sm opacity-80">Astana</p>
+      <button class="mt-4 px-4 py-2 bg-white text-purple-600 font-medium rounded-lg">Edit profile</button>
+    </div>
+
+     <br><br><br> <br> <br><br><br> <br> <br><br><br> <br> <br><br><br> <br> <br>
+     <br><br><br> <br>
+    <footer class="py-10 text-center text-sm text-purple-600">
+    © 2025 FreelanceHub.
+  </footer>
+  </aside>
+
+  <!-- чарт -->
+  <script>
+    new Chart(document.getElementById("doughnutChart"), {
+      type: 'doughnut',
+      data: {
+        labels: ["Completed", "Remaining"],
+        datasets: [{
+          data: [1, 99],
+          backgroundColor: ["#7e3af2", "#e5e7eb"],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        plugins: { legend: { display: false } },
+        cutout: "80%"
+      }
+    });
+
+    // лайн
+    new Chart(document.getElementById("lineChart"), {
+      type: 'line',
+      data: {
+        labels: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+        datasets: [{
+          data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+          borderColor: "#7e3af2",
+          backgroundColor: "rgba(126,58,242,0.2)",
+          fill: true,
+          tension: 0.4
+        }]
+      },
+      options: {
+        plugins: { legend: { display: false } },
+        scales: { y: { beginAtZero: true } }
+      }
+    });
+  </script>
+</body>
+</html>
